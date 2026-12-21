@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Boat Cafe & Resto Curup</title>
+<meta name="description" content="Makan santai di atas kapal. Lesehan, saung, dan meja kursi di Curup, Rejang Lebong.">
+<style>
+:root{--hijau:#2f4a35;--sage:#8aa17f;--kayu:#7a5230;--krem:#f6efe2;--oranye:#e08a2e;--teks:#2b2b2b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--teks);background:var(--krem);line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;background:var(--hijau);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 24px;z-index:10;flex-wrap:wrap;gap:8px}
+nav .logo{font-size:1.3rem;font-weight:bold}
+nav ul{list-style:none;display:flex;gap:18px;flex-wrap:wrap}
+nav ul a:hover{color:var(--oranye)}
+.hero{background:linear-gradient(rgba(47,74,53,.75),rgba(47,74,53,.75)),url('GANTI-foto-utama.jpg') center/cover,var(--sage);color:#fff;text-align:center;padding:110px 20px}
+.hero h1{font-size:2.6rem;margin-bottom:12px}
+.hero p{max-width:560px;margin:0 auto 26px;font-size:1.1rem}
+.btn{display:inline-block;padding:12px 26px;border-radius:30px;margin:6px;font-weight:bold}
+.btn-utama{background:var(--oranye);color:#fff}
+.btn-garis{border:2px solid #fff;color:#fff}
+section{padding:60px 24px;max-width:1000px;margin:auto}
+h2{color:var(--hijau);font-size:1.9rem;text-align:center;margin-bottom:28px}
+.tentang p{text-align:center;max-width:700px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.kartu{background:#fff;border-radius:14px;padding:22px;box-shadow:0 4px 14px rgba(0,0,0,.08);text-align:center}
+.kartu h3{color:var(--kayu);margin-bottom:8px}
+.foto{background:var(--sage);height:150px;border-radius:10px;margin-bottom:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:.9rem;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover}
+.harga{color:var(--oranye);font-weight:bold}
+.galeri{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.galeri .foto{height:140px;margin:0}
+.lokasi{background:var(--hijau);color:#fff;max-width:none}
+.lokasi h2{color:#fff}
+.lokasi .isi{max-width:700px;margin:auto;text-align:center}
+.peta{margin-top:20px;border-radius:12px;overflow:hidden}
+.peta iframe{width:100%;height:300px;border:0}
+.kontak{text-align:center}
+.wa{background:#25d366;color:#fff}
+footer{background:var(--kayu);color:#fff;text-align:center;padding:20px;font-size:.9rem}
+@media(max-width:600px){.hero h1{font-size:2rem}.hero{padding:80px 16px}}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">⚓ The Boat Curup</div>
+<ul>
+<li><a href="#beranda">Beranda</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#galeri">Galeri</a></li>
+<li><a href="#lokasi">Lokasi</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+</nav>
+
+<header class="hero" id="beranda">
+<h1>Makan Santai di Atas Kapal</h1>
+<p>Lesehan di kapal, saung, atau meja kursi. Cocok untuk keluarga dan kumpul bareng.</p>
+<a class="btn btn-utama" href="#menu">Lihat Menu</a>
+<a class="btn btn-garis" href="#kontak">Hubungi Kami</a>
+</header>
+
+<section class="tentang">
+<h2>Tentang Kami</h2>
+<p>The Boat Cafe & Resto adalah tempat makan dengan suasana unik di Curup. Nikmati hidangan lezat sambil bersantai di lesehan berbentuk kapal, saung yang adem, atau meja kursi yang nyaman. Tempat yang pas untuk makan bersama orang tersayang.</p>
+</section>
+
+<section>
+<h2>Pilih Suasana Favoritmu</h2>
+<div class="grid">
+<div class="kartu"><h3>Lesehan di Kapal</h3><p>Duduk santai di atas kapal kayu, pengalaman makan yang beda dari yang lain.</p></div>
+<div class="kartu"><h3>Saung Lesehan</h3><p>Saung terbuka yang sejuk, pas untuk ngobrol lama bersama keluarga.</p></div>
+<div class="kartu"><h3>Meja dan Kursi</h3><p>Pilihan nyaman untuk makan siang, rapat santai, atau bertemu teman.</p></div>
+</div>
+</section>
+
+<section id="menu">
+<h2>Menu Andalan</h2>
+<div class="grid">
+<!-- GANTI nama menu, harga, dan foto dengan data asli dari pemilik -->
+<div class="kartu"><div class="foto">Foto menu 1</div><h3>GANTI Nama Menu 1</h3><p class="harga">Rp 00.000</p></div>
+<div class="kartu"><div class="foto">Foto menu 2</div><h3>GANTI Nama Menu 2</h3><p class="harga">Rp 00.000</p></div>
+<div class="kartu"><div class="foto">Foto menu 3</div><h3>GANTI Nama Menu 3</h3><p class="harga">Rp 00.000</p></div>
+<div class="kartu"><div class="foto">Foto menu 4</div><h3>GANTI Nama Menu 4</h3><p class="harga">Rp 00.000</p></div>
+</div>
+</section>
+
+<section id="galeri">
+<h2>Galeri</h2>
+<div class="galeri">
+<!-- GANTI dengan foto asli, contoh: <div class="foto"><img src="foto1.jpg" alt="Suasana"></div> -->
+<div class="foto">Foto 1</div><div class="foto">Foto 2</div><div class="foto">Foto 3</div>
+<div class="foto">Foto 4</div><div class="foto">Foto 5</div><div class="foto">Foto 6</div>
+</div>
+</section>
+
+<section class="lokasi" id="lokasi">
+<div class="isi">
+<h2>Lokasi & Jam Buka</h2>
+<p>Jl. MH Thamrin No. 170, Air Rambai, Curup, Kabupaten Rejang Lebong, Bengkulu</p>
+<p>Buka setiap hari, pukul 09.00 sampai 22.00</p>
+<div class="peta">
+<iframe src="https://www.google.com/maps?q=The+Boat+Cafe+Resto+Curup&output=embed" loading="lazy"></iframe>
+</div>
+</div>
+</section>
+
+<section class="kontak" id="kontak">
+<h2>Hubungi Kami</h2>
+<p>Reservasi tempat atau tanya menu lewat WhatsApp.</p>
+<!-- GANTI 6281234567890 dengan nomor WhatsApp asli, awali 62 tanpa 0 -->
+<a class="btn wa" href="https://wa.me/6281234567890?text=Halo%20The%20Boat%2C%20saya%20mau%20reservasi">Chat WhatsApp</a>
+<!-- GANTI link Instagram jika ada -->
+<a class="btn btn-utama" href="https://instagram.com/GANTI">Instagram</a>
+</section>
+
+<footer>© 2026 The Boat Cafe & Resto Curup. Semua hak dilindungi.</footer>
+
+</body>
+</html>
